@@ -1,0 +1,489 @@
+/* ===================================
+   Bar Südwest - Responsive Stylesheet
+   Mobile-First Responsive Design
+   =================================== */
+
+/* === TABLET (768px and below) === */
+@media (max-width: 768px) {
+    :root {
+        --spacing-lg: 2rem;
+        --spacing-xl: 3rem;
+        --spacing-2xl: 4rem;
+        --navbar-height: 70px;
+    }
+
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        top: var(--navbar-height);
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - var(--navbar-height));
+        background-color: var(--bg-darker);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: var(--spacing-lg);
+        gap: var(--spacing-sm);
+        transition: left var(--transition-normal);
+        box-shadow: var(--shadow-xl);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-link {
+        width: 100%;
+        padding: var(--spacing-md);
+        font-size: 1.1rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+
+    .nav-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .nav-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(8px, -8px);
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 500px;
+        background-attachment: scroll;
+    }
+
+    .hero-title {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+    }
+
+    .hero-subtitle {
+        font-size: clamp(1rem, 4vw, 1.4rem);
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* About */
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    /* Menu */
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: var(--spacing-sm);
+    }
+
+    /* Lightbox */
+    .lightbox-close {
+        top: 10px;
+        right: 10px;
+        width: 50px;
+        height: 50px;
+        font-size: 2rem;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+        font-size: 2rem;
+        padding: 0.75rem;
+    }
+
+    .lightbox-prev {
+        left: 10px;
+    }
+
+    .lightbox-next {
+        right: 10px;
+    }
+
+    .lightbox-counter {
+        bottom: 20px;
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Location */
+    .location-content {
+        grid-template-columns: 1fr;
+    }
+
+    .location-map {
+        min-height: 350px;
+    }
+
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+
+    /* Scroll to top */
+    .scroll-top {
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* === MOBILE (480px and below) === */
+@media (max-width: 480px) {
+    :root {
+        --spacing-md: 1.5rem;
+        --spacing-lg: 1.5rem;
+        --spacing-xl: 2rem;
+        --spacing-2xl: 3rem;
+    }
+
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    .section {
+        padding: var(--spacing-xl) 0;
+    }
+
+    /* Typography */
+    .section-title {
+        font-size: clamp(1.8rem, 6vw, 2.5rem);
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+    }
+
+    /* Navigation */
+    .nav-brand h2 {
+        font-size: 1.4rem;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero-title {
+        font-size: clamp(2rem, 12vw, 3rem);
+        letter-spacing: 1px;
+    }
+
+    .hero-subtitle {
+        font-size: clamp(0.9rem, 5vw, 1.2rem);
+    }
+
+    .hero-hours {
+        font-size: 0.95rem;
+    }
+
+    .btn {
+        padding: 0.875rem 2rem;
+        font-size: 0.9rem;
+    }
+
+    /* About */
+    .about-text .lead {
+        font-size: 1.1rem;
+    }
+
+    .about-text p {
+        font-size: 1rem;
+    }
+
+    .feature-card {
+        padding: var(--spacing-md);
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+    }
+
+    .feature-card h3 {
+        font-size: 1.2rem;
+    }
+
+    /* Menu */
+    .menu-category {
+        padding: var(--spacing-md);
+    }
+
+    .menu-category-title {
+        font-size: 1.5rem;
+    }
+
+    .menu-item h4 {
+        font-size: 1.1rem;
+    }
+
+    .menu-item-description {
+        font-size: 0.9rem;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-sm);
+    }
+
+    .gallery-icon {
+        font-size: 2rem;
+    }
+
+    /* Events */
+    .event-icon {
+        font-size: 3.5rem;
+    }
+
+    .event-content h3 {
+        font-size: 2rem;
+    }
+
+    .event-time {
+        font-size: 1.1rem;
+    }
+
+    .event-description {
+        font-size: 1rem;
+    }
+
+    /* Reviews */
+    .rating-stars {
+        font-size: 1.5rem;
+    }
+
+    .rating-text {
+        font-size: 1rem;
+    }
+
+    .review-card {
+        padding: var(--spacing-md);
+    }
+
+    .review-text {
+        font-size: 0.95rem;
+    }
+
+    /* Location */
+    .info-card {
+        padding: var(--spacing-md);
+    }
+
+    .info-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .location-map {
+        min-height: 300px;
+    }
+
+    /* Contact */
+    .contact-card {
+        padding: var(--spacing-md);
+    }
+
+    .contact-icon {
+        font-size: 2.5rem;
+    }
+
+    .contact-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .contact-form-container {
+        padding: var(--spacing-md);
+    }
+
+    .contact-form-container h3 {
+        font-size: 1.5rem;
+    }
+
+    .social-links {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    .social-links a {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer {
+        padding: var(--spacing-lg) 0 var(--spacing-sm);
+    }
+
+    .footer-section h3 {
+        font-size: 1.5rem;
+    }
+
+    .footer-section h4 {
+        font-size: 1.1rem;
+    }
+
+    /* Scroll to top */
+    .scroll-top {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+/* === LARGE DESKTOP (1400px and above) === */
+@media (min-width: 1400px) {
+    :root {
+        --max-width: 1600px;
+        --spacing-2xl: 8rem;
+    }
+
+    .section {
+        padding: var(--spacing-2xl) 0;
+    }
+
+    .hero {
+        min-height: 700px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* === LANDSCAPE MOBILE === */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-cta {
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .hero-hours {
+        margin-top: var(--spacing-sm);
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+}
+
+/* === PRINT STYLES === */
+@media print {
+    .navbar,
+    .hero-cta,
+    .scroll-indicator,
+    .lightbox,
+    .contact-form,
+    .scroll-top,
+    .nav-toggle {
+        display: none !important;
+    }
+
+    .hero {
+        height: auto;
+        min-height: auto;
+        page-break-after: always;
+    }
+
+    .section {
+        page-break-inside: avoid;
+    }
+
+    body {
+        color: #000;
+        background: #fff;
+    }
+
+    .section-dark {
+        background: #fff;
+        color: #000;
+    }
+
+    a {
+        text-decoration: underline;
+    }
+}
+
+/* === HIGH CONTRAST MODE === */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-color: #e8c8a0;
+        --text-primary: #ffffff;
+        --text-dark: #000000;
+        --border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .btn {
+        border: 2px solid currentColor;
+    }
+}
+
+/* === REDUCED MOTION === */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .hero {
+        background-attachment: scroll;
+    }
+}
+
+/* === DARK MODE SUPPORT === */
+@media (prefers-color-scheme: dark) {
+    /* Already using dark theme, but can add overrides if needed */
+    .about-text p,
+    .feature-card p,
+    .review-text {
+        color: #d4d4d4;
+    }
+}

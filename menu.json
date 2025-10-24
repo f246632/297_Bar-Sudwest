@@ -1,0 +1,61 @@
+{
+  "cocktails": [
+    {
+      "category": "Classic Cocktails",
+      "items": [
+        {"name": "Old Fashioned", "description": "Bourbon, Angostura, Zucker, Orange"},
+        {"name": "Negroni", "description": "Gin, Campari, Vermouth Rosso"},
+        {"name": "Martini", "description": "Gin oder Vodka, Dry Vermouth"},
+        {"name": "Manhattan", "description": "Rye Whiskey, Sweet Vermouth, Angostura"},
+        {"name": "Whiskey Sour", "description": "Bourbon, Zitrone, Zucker, Eiweiß"}
+      ]
+    },
+    {
+      "category": "House Specialties",
+      "items": [
+        {"name": "Südwest Signature", "description": "Unsere besondere Kreation mit lokalen Spirituosen"},
+        {"name": "Berlin Mule", "description": "Vodka, Ingwer, Limette, Minze"},
+        {"name": "Jazz Night Special", "description": "Wechselnde Kreation jeden Montag"}
+      ]
+    }
+  ],
+  "drinks": [
+    {
+      "category": "Spirits & Whiskey",
+      "items": [
+        {"name": "Premium Whiskey Selection", "description": "Große Auswahl an Scotch, Bourbon und Rye"},
+        {"name": "Gin Selection", "description": "Handverlesene Gins aus Deutschland und weltweit"},
+        {"name": "Vodka & Rum", "description": "Klassische und Premium-Optionen"}
+      ]
+    },
+    {
+      "category": "Wine & Beer",
+      "items": [
+        {"name": "Rotwein & Weißwein", "description": "Ausgewählte Weine aus Europa"},
+        {"name": "Craft Beer", "description": "Berliner und internationale Craft-Biere"},
+        {"name": "Softdrinks", "description": "Hausgemachte Limonaden und klassische Optionen"}
+      ]
+    }
+  ],
+  "snacks": [
+    {
+      "name": "Oliven & Nüsse",
+      "description": "Kleine Snacks zu Ihrem Drink"
+    },
+    {
+      "name": "Käse & Charcuterie",
+      "description": "Auswahl an Käse und Aufschnitt"
+    },
+    {
+      "name": "Bruschetta",
+      "description": "Geröstetes Brot mit frischen Toppings"
+    }
+  ],
+  "special_events": {
+    "monday_jazz": {
+      "title": "Live Jazz Montags",
+      "description": "Genießen Sie Live-Jazz jeden Montag Abend (Oktober bis Mai)",
+      "time": "Ab 20:00 Uhr"
+    }
+  }
+}

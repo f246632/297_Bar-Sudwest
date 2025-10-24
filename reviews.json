@@ -1,0 +1,36 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "45+",
+  "yelp_rating": "4.5/5",
+  "sources": ["Google Maps", "Yelp", "TripAdvisor"],
+  "reviews": [
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "Ein gemütlicher Ort mit freundlichem Service, guter Musik (hauptsächlich Jazz und Blues) und toller Atmosphäre. Die Cocktails sind perfekt gemischt!",
+      "date": "2024",
+      "source": "Google"
+    },
+    {
+      "author": "Jazz Enthusiast",
+      "rating": 5,
+      "text": "Perfect neighborhood bar! Live jazz on Mondays is a treat. Great cocktails, cozy atmosphere, and friendly staff. Highly recommend for a relaxed evening.",
+      "date": "2024",
+      "source": "Yelp"
+    },
+    {
+      "author": "Friedenau Resident",
+      "rating": 4,
+      "text": "Tolle Bar in Friedenau. Sehr entspannte Atmosphäre, kleine Snacks und ausgezeichnete Drinks. Montags gibt es Live-Jazz - absolut empfehlenswert!",
+      "date": "2024",
+      "source": "TripAdvisor"
+    },
+    {
+      "author": "Cocktail Lover",
+      "rating": 5,
+      "text": "One of the best cocktail bars in the area. Professional bartenders who really know their craft. The atmosphere is cultivated yet relaxed.",
+      "date": "2024",
+      "source": "Google"
+    }
+  ]
+}
